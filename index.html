@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>左側滑出導覽列範例</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home">
+  <aside id="sideNav" class="closed" aria-hidden="true">
+    <nav>
+      <ul id="navList">
+    <li><a href="projects.html">第一單元作品</a></li>
+  <li><a href="lecture1.html">第一單元講義</a></li>
+    <li><a href="quiz.html">測驗系統</a></li>
+    <li><a href="quiznotes.html">測驗卷筆記</a></li>
+    <li><a href="worknotes.html">作品筆記</a></li>
+        <li class="has-submenu">
+          <a href="tku.html" class="submenu-link">淡江大學</a>
+          <button class="submenu-toggle" aria-expanded="false" aria-label="展開子選單">▾</button>
+          <ul class="submenu" aria-hidden="true">
+            <li class="submenu-item"><a href="edtech.html">教育科技學系</a></li>
+          </ul>
+        </li>
+  <li><a href="index.html">回到首頁</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main>
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+    <div class="home-content">
+      <h1>歡迎</h1>
+    </div>
+  </main>
+
+  <div id="edgeDetector" aria-hidden="true"></div>
+
+  <script src="home.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
